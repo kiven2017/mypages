@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>个人信息收集清单 - 婴儿摇椅 App</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 28px 18px 60px;
+      font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      background: #f7f3ee;
+      color: #2d2621;
+      line-height: 1.75;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      background: #fffdf9;
+      border: 1px solid #e1d6ca;
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 18px 48px rgba(60, 42, 28, 0.07);
+    }
+    h1 { margin-top: 0; }
+    .meta, .note { color: #6d6258; }
+    .note {
+      background: #fff3e9;
+      border: 1px solid #efc8ab;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 18px 0 22px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+    }
+    th, td {
+      border: 1px solid #e1d6ca;
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+      font-size: 15px;
+    }
+    th { background: #fff3e9; }
+    a { color: #b86832; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>个人信息收集清单</h1>
+    <div class="meta">
+      适用 App：婴儿摇椅<br>
+      更新日期：2026-05-23
+    </div>
+
+    <div class="note">
+      此页不是法律强制统一模板，但对应用商店审核很有帮助。你这个版本如果确实是纯离线蓝牙 App，就尽量保持“少收集、少声明、和实际一致”。
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>业务功能</th>
+          <th>收集的信息</th>
+          <th>使用目的</th>
+          <th>必要性</th>
+          <th>处理方式</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>蓝牙设备搜索与连接</td>
+          <td>蓝牙权限、附近设备权限、设备广播信息、连接状态</td>
+          <td>发现并连接宝宝摇椅设备</td>
+          <td>必要</td>
+          <td>在本地终端及连接会话中处理</td>
+        </tr>
+        <tr>
+          <td>部分 Android 设备蓝牙扫描兼容</td>
+          <td>定位权限或定位相关系统授权</td>
+          <td>满足部分 Android 系统对蓝牙扫描的授权要求</td>
+          <td>按系统和机型可能必要</td>
+          <td>仅用于蓝牙搜索和连接，不用于持续定位</td>
+        </tr>
+        <tr>
+          <td>设备状态查看</td>
+          <td>设备电量、档位、模式、定时、故障码</td>
+          <td>在本地展示设备实时状态</td>
+          <td>必要</td>
+          <td>本地处理和展示</td>
+        </tr>
+        <tr>
+          <td>本地故障排查</td>
+          <td>错误提示信息、设备异常信息</td>
+          <td>帮助用户判断当前连接或控制异常</td>
+          <td>必要</td>
+          <td>本地处理；不默认上传</td>
+        </tr>
+        <tr>
+          <td>意见反馈/客服</td>
+          <td>您主动提供的联系方式与问题描述</td>
+          <td>联系用户并处理问题</td>
+          <td>用户主动提供</td>
+          <td>仅在您主动联系客服时处理</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p><a href="./index.html">返回文档首页</a></p>
+  </main>
+</body>
+</html>

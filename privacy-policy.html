@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 - 婴儿摇椅 App</title>
+  <style>
+    :root {
+      --bg: #f5f2ec;
+      --paper: #fffdf9;
+      --text: #2f2722;
+      --muted: #6c6157;
+      --line: #e1d4c6;
+      --accent: #b86832;
+      --soft: #fff2e6;
+      --warn: #80401a;
+      --table: #fbf7f3;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      color: var(--text);
+      line-height: 1.85;
+      background:
+        radial-gradient(circle at top right, rgba(184, 104, 50, 0.13), transparent 24rem),
+        linear-gradient(180deg, #fbf9f5 0%, var(--bg) 100%);
+    }
+
+    main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 32px 20px 72px;
+    }
+
+    .page {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      box-shadow: 0 18px 48px rgba(63, 43, 28, 0.08);
+      overflow: hidden;
+    }
+
+    header {
+      padding: 28px 28px 18px;
+      background: linear-gradient(180deg, #fff6ed, #fffdf9);
+      border-bottom: 1px solid var(--line);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 5vw, 40px);
+      line-height: 1.15;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .alert {
+      margin: 22px 28px 0;
+      padding: 16px 18px;
+      background: var(--soft);
+      border: 1px solid #f2c4a1;
+      border-radius: 16px;
+      color: var(--warn);
+    }
+
+    .content {
+      padding: 8px 28px 32px;
+    }
+
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+
+    p, li {
+      font-size: 16px;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      background: var(--table);
+      border: 1px solid var(--line);
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+      font-size: 15px;
+    }
+
+    th {
+      background: #fff2e6;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .home {
+      display: inline-block;
+      margin-top: 16px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="page">
+      <header>
+        <h1>隐私政策</h1>
+        <div class="meta">
+          适用 App：婴儿摇椅<br>
+          更新日期：2026-05-23<br>
+          生效日期：2026-05-23<br>
+          运营主体：中山市海一婴童用品有限公司
+        </div>
+      </header>
+
+      <section class="alert">
+        本政策按照当前版本的真实功能起草：离线蓝牙连接、设备控制、设备状态查看与本地处理。当前版本不提供账号，不接入第三方 SDK，不申请网络、通知、相机或相册权限；在部分 Android 设备上，为完成蓝牙设备搜索和连接，系统可能要求开启定位相关授权。
+      </section>
+
+      <section class="content">
+        <h2>一、我们如何收集和使用您的个人信息</h2>
+        <p>我们遵循合法、正当、必要和诚信原则，在实现本 App 基本功能或经您授权同意的范围内处理您的个人信息。本 App 为离线蓝牙工具型应用，主要用于连接和控制婴儿摇椅等智能设备。当前版本不提供账号体系，不以联网为前提提供基础服务。根据当前功能设计，我们处理的信息如下：</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>功能场景</th>
+              <th>信息/权限类型</th>
+              <th>使用目的</th>
+              <th>是否必要</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>蓝牙搜索、连接、配对设备</td>
+              <td>蓝牙权限、附近设备权限、蓝牙设备标识、连接状态</td>
+              <td>发现并连接附近的婴儿摇椅设备，完成配对和控制</td>
+              <td>是，本功能所必需</td>
+            </tr>
+            <tr>
+              <td>部分 Android 设备蓝牙扫描兼容</td>
+              <td>定位权限或定位相关系统授权</td>
+              <td>仅用于满足部分 Android 系统对蓝牙扫描的授权要求，以便搜索和连接蓝牙设备，不用于持续定位或后台跟踪</td>
+              <td>按系统和机型可能必要</td>
+            </tr>
+            <tr>
+              <td>设备控制与状态展示</td>
+              <td>设备运行状态、档位、模式、定时、电量、故障码</td>
+              <td>在本地向您展示设备状态并执行控制指令</td>
+              <td>是，本功能所必需</td>
+            </tr>
+            <tr>
+              <td>本地运行与故障排查</td>
+              <td>App 本地运行过程中产生的必要状态信息、错误提示信息</td>
+              <td>保障 App 在您的设备上正常运行，便于本地排查异常</td>
+              <td>在合理必要范围内</td>
+            </tr>
+            <tr>
+              <td>客服支持</td>
+              <td>您通过电话或电子邮件主动提供的联系方式与问题描述</td>
+              <td>仅在您主动联系我们时处理售后、咨询或故障问题</td>
+              <td>您主动提供时处理</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>若您不同意提供非必要个人信息或非必要权限，不会影响您使用与该等信息无关的基础功能；但可能导致相关扩展功能无法实现。对于离线蓝牙控制这一基础功能，我们仅在必要范围内申请和使用权限。</p>
+
+        <h2>二、我们不主动收集的内容说明</h2>
+        <p>基于当前已知业务场景，本 App 不以实现基础蓝牙连接和设备控制为目的，主动要求您提供以下与功能无关的信息：通讯录、短信、通话记录、相册内容、相机拍摄内容、麦克风录音、人脸信息、身份证号码、银行卡信息等。关于位置信息，当前版本仅可能在部分 Android 设备中因蓝牙扫描兼容需要触发定位相关授权，不用于持续定位或后台跟踪。当前版本也不提供账号注册、在线支付、社区互动等功能。若后续新增相关功能，我们会另行告知并取得必要授权。</p>
+
+        <h2>三、关于婴幼儿相关信息</h2>
+        <p>本 App 面向婴儿摇椅设备的使用者或监护人提供配套服务。原则上，您应作为监护人或具备完全民事行为能力的成年人使用本 App。若您在反馈、售后或其他场景中主动提交与婴幼儿有关的信息，请确保该提交具有合法性、正当性和必要性，并已获得相应监护授权。</p>
+        <p>如您的产品实际会记录婴儿昵称、月龄、身高体重、睡眠数据、哭闹识别结果、视频音频数据等，请务必在上线前补充专门条款。</p>
+
+        <h2>四、设备权限调用说明</h2>
+        <p>为实现相关功能，我们可能申请下列系统权限：</p>
+        <ul>
+          <li>蓝牙/附近设备权限：用于搜索、连接、通信和控制婴儿摇椅设备。</li>
+          <li>定位权限或定位相关系统授权：仅在部分 Android 设备上用于满足蓝牙扫描和连接的系统要求，不用于持续定位或后台跟踪。</li>
+        </ul>
+        <p>您可以在设备系统设置中关闭相关权限，但关闭后部分功能可能无法使用或体验受影响。</p>
+
+        <h2>五、我们如何使用 Cookie 或类似技术</h2>
+        <p>本 App 当前版本以离线蓝牙功能为主，不依赖网页账号体系提供基础服务，当前版本不使用 Cookie 或类似技术处理您的个人信息。</p>
+
+        <h2>六、我们如何共享、转让、公开披露您的个人信息</h2>
+        <p>除以下情形外，我们不会向第三方共享、转让或公开披露您的个人信息：</p>
+        <ul>
+          <li>获得您的单独同意或基于您的主动指示；</li>
+          <li>在您主动联系售后或客服、并明确授权我们处理相关问题时，于必要范围内提供给受托服务方；</li>
+          <li>依据法律法规、监管要求、司法或行政机关要求；</li>
+          <li>在涉及合并、分立、解散、被宣告破产等变更场景下，依法向承继主体转移，并要求其继续履行个人信息保护义务。</li>
+        </ul>
+        <p>当前版本未接入会独立收集个人信息的第三方 SDK，详见《<a href="./third-party-sdk-list.html">第三方共享清单</a>》。</p>
+
+        <h2>七、我们如何存储您的个人信息</h2>
+        <p>由于本 App 当前版本以离线使用为主，基础蓝牙连接和设备控制信息通常仅在您的本地设备上处理。我们仅在您主动联系售后、反馈问题或法律法规要求的情况下，于实现对应目的所必需的最短期限内处理相关信息。</p>
+
+        <h2>八、我们如何保护您的个人信息</h2>
+        <p>我们已采取或将采取合理可行的安全措施保护您的个人信息，包括但不限于最小授权原则、权限隔离、安全测试与漏洞修复机制。但请您理解，终端设备、操作系统和蓝牙通信环境仍可能存在不可完全避免的安全风险。</p>
+
+        <h2>九、您的权利</h2>
+        <p>在符合法律法规规定的前提下，您通常享有以下权利：</p>
+        <ul>
+          <li>查阅、复制您的个人信息；</li>
+          <li>更正、补充不准确或不完整的信息；</li>
+          <li>删除您的个人信息；</li>
+          <li>撤回授权同意；</li>
+          <li>要求对本政策进行解释说明。</li>
+        </ul>
+        <p>您可通过本政策列明的联系方式与我们联系。为保障安全，我们可能需要验证您的身份。</p>
+
+        <h2>十、未成年人保护</h2>
+        <p>我们原则上面向成年人提供服务。若您是不满十四周岁的未成年人，请在监护人陪同下阅读本政策，并在取得监护人同意后使用本 App。由于本 App 面向婴儿用品控制场景，监护人应谨慎管理设备使用与 App 操作权限。</p>
+
+        <h2>十一、本政策的更新</h2>
+        <p>我们可能基于业务变化、功能新增、法律法规更新或监管要求修订本政策。若更新将导致您的权利义务发生重大变化，我们会通过弹窗、页面公示、站内通知或其他合理方式提示您。</p>
+
+        <h2>十二、如何联系我们</h2>
+        <p>如您对本隐私政策有任何疑问、意见、建议、投诉或举报，可通过以下方式联系我们：</p>
+        <ul>
+          <li>运营主体：中山市海一婴童用品有限公司</li>
+          <li>客服邮箱：nmslgyp@163.com</li>
+          <li>联系电话：15113385225</li>
+          <li>联系地址：中山市小榄镇泰丰工业区裕成三路</li>
+        </ul>
+        <p>我们将在收到您的请求后，于合理期限内回复处理。</p>
+
+        <a class="home" href="./index.html">返回文档首页</a>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
